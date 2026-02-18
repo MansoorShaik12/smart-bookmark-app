@@ -20,18 +20,17 @@ The Smart Bookmark App is a high-performance, real-time bookmark manager.
 - **Icons:** Lucide React
 - **Deployment:** Vercel
 
----
+- **Frontend**: Next.js 16.1.6, React 19.2.3
+- **Styling**: Custom CSS (no Tailwind/Bootstrap)
+- **Authentication**: Supabase Auth with Google OAuth
+- **Database**: Supabase PostgreSQL
+- **Real-time**: Supabase Realtime subscriptions
+- **Deployment**: Vercel
+- **Icons**: Lucide React
 
-## 📋 Step 1: Initial Setup
-1. **Initialize Project:**
-   ```bash
-   npx create-next-app@latest smart-bookmark-app --typescript --tailwind --eslint --app --src-dir
-   ```
-2. **Install Dependencies:**
-   ```bash
-   npm install @supabase/supabase-js @supabase/ssr lucide-react
-   ```
+## 🏗️ Project Setup & Architecture
 
+### Initial Setup
 ---
 
 ## 💾 Step 2: Supabase Configuration
